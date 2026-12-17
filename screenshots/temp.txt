@@ -1,5 +1,0 @@
-this folder is used for the repo to upload images to the readme file
-
-you can delete it if you wish
-
-use code "fevers" #EpicPartner
