@@ -1,0 +1,134 @@
+.epic-page {height:100%;min-height:0;overflow:hidden}
+.epic-head,.epic-tabs,.epic-page>p {flex:none}
+.epic-head h1 {font-size:26px;margin-bottom:4px}
+.epic-tabs {align-self:start;flex-wrap:wrap}
+.epic-tabs button {padding:7px 11px}
+.epic-tabs svg,.epic-toolbar svg {width:14px;height:14px}
+.epic-body {flex:1;min-height:0;overflow:auto;scrollbar-width:thin;padding:2px 4px 12px 0}
+.epic-account-view,.epic-locker,.epic-explorer,.epic-changes {display:grid;gap:12px;align-content:start}
+.epic-page h2 {font-size:16px}
+.epic-page .epic-dim,.epic-lines dt {color:var(--dim)}
+dialog.epic-login {width:min(444px,calc(100% - 32px));border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.epic-login>section {display:grid;gap:13px;padding:24px;text-align:center}
+.epic-page .epic-login h2 {font-size:21px}
+.epic-login code {display:block;padding:14px 8px;border-radius:7px;background:var(--bg);font-weight:750;font-size:32px;overflow-wrap:anywhere}
+.epic-login p {margin:0;color:var(--dim)}
+.epic-login-actions {display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.epic-login-actions :is(a,button) {display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:6px 10px;border-radius:7px;text-decoration:none}
+.epic-login-actions a:focus-visible {outline:2px solid #70afff;outline-offset:2px}
+.epic-login-feedback {min-height:1em}
+.epic-metrics {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.epic-metrics>div {padding:12px 14px;display:grid;gap:4px;background:var(--card);border-radius:10px}
+.epic-metrics small {color:var(--dim)}
+.epic-metrics b {font-size:26px;font-variant-numeric:tabular-nums}
+.epic-account-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.epic-card {background:var(--card);border-radius:10px;padding:14px 16px}
+.epic-connection {padding:10px 2px}
+.epic-services p {margin:5px 0 8px}
+.epic-account-grid h2,.epic-card>header h2 {margin-bottom:10px}
+.epic-card>header {display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:0}
+.epic-card>header h2 {margin-bottom:0}
+.epic-account-grid details {margin-top:8px}
+.epic-lines {margin:0}
+.epic-lines>div {display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.epic-lines>div:last-child {border-bottom:0}
+.epic-lines dd {text-align:right;margin:0}
+.epic-lines dd small {display:block}
+.epic-strip {display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.epic-strip button {flex:none;width:92px;display:grid;gap:5px;text-align:left;padding:5px;background:transparent}
+.epic-strip button:hover {background:var(--line)}
+.epic-strip b {font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:var(--dim)}
+.epic-strip .epic-locker-art {width:92px;height:92px}
+.epic-page summary {cursor:pointer}
+.epic-search {position:relative;flex:1 1 160px;display:flex;align-items:center}
+.epic-search svg {position:absolute;left:8px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--dim);width:14px;height:14px}
+.epic-search input[type=search] {width:100%;padding-left:29px}
+.epic-toolbar button,.epic-toolbar select {min-height:32px;border-radius:7px}
+.epic-locker-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:8px}
+.epic-locker-grid button {display:grid;gap:4px;align-content:start;text-align:left;padding:6px;background:var(--card);border-radius:8px;overflow:hidden}
+.epic-locker-grid b,.epic-locker-grid small {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.epic-locker-art {position:relative;display:grid;place-items:center;aspect-ratio:1;border-radius:5px;
+  background:color-mix(in srgb,var(--item-tier) 23%,var(--bg));border-bottom:2px solid var(--item-tier)}
+.epic-locker-art svg {width:28px;height:28px;color:var(--dim)}
+.epic-locker-art img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:inherit}
+.epic-locker-selection {display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.epic-locker-selection small {display:block;margin-top:3px}
+.epic-tree,.epic-explorer .epic-response {padding:10px 12px;background:var(--card);border-radius:8px;border:1px solid var(--line);overflow:auto}
+.epic-explorer .epic-response {max-height:none}
+.epic-tree details>div {padding-left:12px;border-left:1px solid var(--line)}
+.epic-tree summary,.epic-json-row {padding:5px 0;overflow-wrap:anywhere}
+.epic-json-row {display:grid;grid-template-columns:minmax(90px,1fr) minmax(0,2fr);gap:8px;border-bottom:1px solid var(--line)}
+.epic-json-row code {color:#83baff}
+.epic-setup {padding:9px 11px;border:1px solid var(--line);border-radius:7px;margin-bottom:12px}
+.epic-setup p {margin-top:8px;color:var(--dim);overflow-wrap:anywhere}
+.epic-source-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:8px;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.epic-source-grid>div {padding:7px 0}
+.epic-source-grid dt {display:flex;align-items:baseline;gap:8px}
+.epic-source-grid dt b {color:var(--dim);font-size:12px}
+.epic-source-grid dd {font-size:12px;margin:4px 0 0;color:var(--dim)}
+.epic-source-grid dd.good {color:#4ade80}
+.epic-change-list details {border-top:1px solid var(--line)}
+.epic-change-list summary {padding:10px 0;overflow-wrap:anywhere}
+.epic-change-list summary small {margin-left:9px}
+.epic-change-list dl {margin:0 0 10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.epic-change-list dl div {border-left:2px solid var(--line);padding-left:8px}
+.epic-change-list dd {margin:4px 0 0;overflow-wrap:anywhere}
+.epic-hotfix-reader {border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.epic-hotfix-reader header {display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin-bottom:10px}
+.epic-hotfix-reader h2 {display:flex;align-items:center;gap:8px}
+.epic-hotfix-explorer {display:grid;grid-template-columns:260px minmax(0,1fr);gap:12px;align-items:start}
+.epic-hotfix-files {display:grid;gap:8px;background:var(--card);border-radius:10px;padding:10px;align-content:start}
+.epic-hotfix-list {display:grid;gap:4px;max-height:560px;overflow:auto;scrollbar-width:thin}
+.epic-hotfix-list button {display:grid;gap:3px;text-align:left;background:transparent;border-radius:7px;padding:8px 9px}
+.epic-hotfix-list button:hover {background:var(--line)}
+.epic-hotfix-list button[aria-pressed=true] {background:#26344d}
+.epic-hotfix-list .row {display:flex;justify-content:space-between;align-items:center;gap:6px}
+.epic-hotfix-list b {font-size:12.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.epic-hotfix-list small {color:var(--dim);font-size:11px}
+.epic-hotfix-list .pill {flex:none;border-radius:5px;padding:1px 6px;font-size:10px;font-weight:700;letter-spacing:.02em;color:#2a1d05}
+.epic-hotfix-list .pill.new {background:#4f95e3;color:#fff}
+.epic-hotfix-list .pill.changed {background:#e0a84f}
+.epic-hotfix-view {min-width:0;display:grid;gap:8px;align-content:start}
+.epic-hotfix-nav {display:flex;align-items:center;gap:4px;color:var(--dim)}
+.epic-hotfix-nav select {max-width:260px}
+.epic-ini-view,.epic-code-view {display:grid;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:8px;
+  padding:4px 14px;max-height:520px;overflow:auto;scrollbar-width:thin}
+.epic-code-view {padding:8px 0;font:12px/1.6 Menlo,monospace;white-space:pre}
+.code-line {padding:0 14px;overflow-x:auto}
+.code-line.add {background:#12261a}
+.code-line.del {background:#2a1417}
+.code-line.hunk {color:#6f6f6f;background:#161616}
+.code-line.hot {background:#2e2710}
+.code-line.match {outline:1px solid #7a6a12}
+.code-num {display:inline-block;width:42px;color:#4a4a4a;user-select:none}
+.epic-hotfix-foot {display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--dim);font-size:11px;flex-wrap:wrap}
+.epic-hotfix-foot label {display:flex;align-items:center;gap:6px}
+@container (max-width:800px) {
+  .epic-hotfix-explorer {grid-template-columns:1fr}
+  .epic-hotfix-list {max-height:220px}
+}
+.ini-section {margin-top:12px;padding-top:10px;border-top:1px solid var(--line);color:#e0a84f;
+  font-weight:700;font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.ini-section:first-child {margin-top:10px;border-top:0}
+.ini-entry {padding:9px 0;border-top:1px solid var(--line)}
+.ini-section+.ini-entry,.ini-section~.ini-entry:first-of-type {border-top:0}
+.ini-head {display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;font:13px Menlo,monospace}
+.ini-kind {font-weight:700;letter-spacing:.02em;font-size:12px}
+.ini-kind.added {color:#6fdc8c}
+.ini-kind.removed {color:#ff7b7b}
+.ini-kind.changed {color:#e0a84f}
+.ini-name {color:#fff;font-weight:600}
+.ini-fields {margin:7px 0 0;display:grid;gap:5px}
+.ini-fields>div:not(.ini-field-pair) {display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr);gap:10px;align-items:baseline}
+.ini-field-pair {display:grid;gap:5px}
+.ini-field-pair>div {display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr);gap:10px;align-items:baseline}
+.ini-fields dt {color:var(--dim);font-size:11px;font:11px Menlo,monospace}
+.ini-fields dd {margin:0;overflow-wrap:anywhere;font:12px/1.5 Menlo,monospace}
+.ini-fields dd.ctx {color:#c9c2b6;background:#1a1a22;border-radius:4px;padding:2px 7px;display:inline-block}
+.ini-fields dd.old {color:#ff9a9a}
+.ini-fields dd.new {color:#8be3a2}
+@container (max-width:620px) {
+  .epic-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .epic-account-grid {grid-template-columns:1fr}
+  .ini-fields>div:not(.ini-field-pair),.ini-field-pair>div {grid-template-columns:1fr}
+}

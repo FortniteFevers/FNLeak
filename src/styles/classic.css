@@ -1,0 +1,61 @@
+:root:not([data-theme]),:root[data-theme=Classic] {
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+aside {border-right:0}
+aside header {margin:22px 19px 10px}
+aside header img {width:140px}
+nav {padding-inline:10px}
+nav h3 {margin:14px 10px 3px;color:#888}
+nav button,aside footer button {padding-inline:10px;height:32px;border-radius:8px;font-weight:400}
+nav .active,nav .active:hover:not(:disabled),aside footer .active,aside footer .active:hover:not(:disabled) {background:#242424;color:var(--ink);border-radius:16px;font-weight:400}
+nav .active::before {display:none}
+nav .active svg,aside footer .active svg {color:#64a2ed}
+aside footer {position:relative;margin:4px 10px 8px}
+aside footer .side-search {position:absolute;right:3px;bottom:0;width:30px;padding:0;justify-content:center;color:var(--dim)}
+.compact aside footer .side-search {position:static;width:100%;justify-content:center}
+.compact nav button,.compact footer button {justify-content:center;padding:0}
+.compact aside header button {right:-6px}
+.content {padding-top:20px}
+.duo .row button,.news article button,.bottom>button {border-radius:15px}
+.news article img,.stories img {border-radius:8px}
+.classic-settings h1,.classic-console h1 {font-size:22px}
+.classic-settings section {background:var(--card);border-radius:8px;padding:12px 16px}
+.classic-settings h2 {margin-bottom:8px;font-size:14px;color:var(--dim)}
+.classic-settings section>label {display:flex;align-items:center;gap:8px;min-height:33px;flex-wrap:wrap}
+.classic-settings label :is(select,input:not([type=checkbox])) {margin-left:auto;min-width:130px}
+.classic-settings input:not([type=checkbox]) {border:1px solid var(--line);border-radius:6px;background:var(--bg);color:inherit;padding:6px 8px}
+.classic-settings section>button {width:fit-content}
+.classic-console {height:100%;min-height:0}
+.classic-console [role=log] {flex:1;min-height:0;overflow:auto;background:#111;border-radius:8px;padding:12px;font:12px/1.6 Menlo,monospace;color:var(--dim)}
+dialog.classic-dialog {background:var(--bg);border-radius:8px}
+.classic-dialog>section {padding:16px}
+.classic-dialog h2 {font-size:16px;text-align:center}
+.classic-dialog .classic-dialog-actions {display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.classic-dialog :is(.classic-dialog-actions>button,form>button) {min-height:32px}
+.classic-dialog .danger {background:#bd3b38;color:white}
+.classic-dialog .danger:hover:not(:disabled) {background:#a32d2a}
+.cache-confirm {width:min(380px,94%)}
+.cache-confirm header {justify-content:center;position:relative}
+.cache-confirm header button {position:absolute;right:0}
+.cache-confirm p {text-align:center;color:var(--dim);padding:0 12px}
+.cache-confirm .classic-dialog-actions button {min-width:100px}
+dialog.map-export-dialog {width:min(340px,94%)}
+.map-export-dialog section {display:grid;justify-items:center;gap:8px}
+.map-export-dialog header {margin:0 0 6px;justify-content:center}
+.classic-segment {display:flex;gap:2px;background:var(--line);padding:3px;border-radius:8px}
+.classic-segment button {background:transparent}
+.map-export-dialog select {min-width:142px}
+.map-export-options {width:195px;max-width:100%}
+.map-export-dialog .map-export-options label {padding:5px 0;border:0;margin:0}
+.map-export-options label:has(:disabled) {color:var(--dim)}
+dialog.past-shop-dialog {width:min(340px,94%)}
+.past-shop-dialog header {justify-content:center;position:relative}
+.past-shop-dialog header button {position:absolute;right:0}
+.past-shop-form {display:grid;justify-items:center;gap:12px;padding:5px 0}
+.past-shop-form select {width:min(200px,100%)}
+.past-shop-form .primary {width:120px}
+dialog.copy-post-dialog {width:min(480px,94%)}
+.copy-post-dialog header {justify-content:center;margin-bottom:7px}
+.copy-post-dialog textarea {margin:0;height:130px;resize:none;padding:8px}
+.copy-post-dialog .classic-dialog-actions button {min-width:90px}
+.copy-post-status {display:block;text-align:center;min-height:14px;margin-top:5px}

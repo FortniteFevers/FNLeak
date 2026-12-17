@@ -1,0 +1,107 @@
+:root {
+  --bg:#141414; --rail:#0f0f0f; --card:#1e1e1e; --line:#2d2d2d; --hover:#3a3a3a;
+  --accent:#3275c4; --dim:#9a9a9a; --ink:#f0ece6;
+  background:var(--bg); color:var(--ink); accent-color:var(--accent);
+}
+:root[data-theme=Midnight] {
+  --bg:#101114; --rail:#0c0d10; --card:#191b20; --line:#292c34; --hover:#252830;
+  --accent:#4388ff; --dim:#a1a8b6; --ink:#f5f6f8;
+  background:var(--bg); color:var(--ink); accent-color:var(--accent);
+}
+:root[data-theme=Graphite] {
+  --bg:#1c1d20; --rail:#161719; --card:#26272b; --line:#383a40; --hover:#32343a;
+}
+:root[data-theme=Black] {
+  --bg:#000; --rail:#080808; --card:#111; --line:#262626; --hover:#202020;
+}
+body { margin:0 }
+button,select,article,.service,.metric,.stories button,.cosmetics .cos-detail,.cosmetics .cos-browser {border-radius:8px}
+button:hover:not(:disabled),.metric:hover:not(:disabled),.service:hover:not(:disabled),aside button:hover:not(:disabled) {background:var(--hover)}
+aside,.logs,.bottom {background:var(--rail)}
+aside {border-right:1px solid var(--line);overflow:hidden}
+.bottom {border-top:1px solid var(--line)}
+aside header button {opacity:1;bottom:-3px;background:transparent;color:var(--dim)}
+aside header img {width:115px}
+aside button {white-space:nowrap}
+nav .active,nav .active:hover:not(:disabled) {background:#4388ff22;color:#92bdff;font-weight:600}
+nav .active::before {background:var(--accent);border-radius:2px}
+nav small,kbd {margin-left:auto;background:var(--line);color:var(--ink);font:11px system-ui;padding:2px 5px;border-radius:4px}
+.commands {display:flex;align-items:center;gap:7px;margin:10px 9px;padding:7px 10px;color:var(--dim);background:var(--card);font-size:12px}
+.version {display:block;color:var(--dim);padding:5px 12px;font-size:11px}
+.compact aside :is(kbd,small) {display:none}
+.compact aside header button {right:-6px}
+.compact .commands {justify-content:center}
+.metric small {border-color:var(--line)}
+.metric small,.news p,.stories span span,nav h3,.edit {color:var(--dim)}
+.metric b,.timer {font-variant-numeric:tabular-nums}
+dialog {border-color:var(--line);box-shadow:0 16px 60px #0007}
+dialog::backdrop {background:#0003}
+dialog label select,dialog label input:not([type=checkbox]) {margin-left:auto}
+dialog label input:not([type=checkbox]) {background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px}
+.palette {margin-top:12vh}
+.palette section {padding:10px}
+.palette section div {display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:10px;margin-bottom:6px}
+.palette input {flex:1;outline:none;background:none;border:0;font-size:16px;color:inherit}
+.palette button,.context button {display:flex;align-items:center;gap:8px;width:100%;padding:10px;background:none}
+.palette button.highlight {background:#4388ff27;color:#a5ceff}
+.palette button svg {margin-left:auto}
+.feedback {position:fixed;bottom:48px;left:50%;transform:translateX(-50%);z-index:20;pointer-events:none}
+.feedback div,.context {background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px #0006}
+.feedback div {padding:12px 16px;display:flex;align-items:center;gap:9px}
+.context {position:fixed;width:172px;z-index:12;padding:5px}
+.skeleton {display:block;background:var(--line);border-radius:6px;width:100%;height:100px}
+.metric .skeleton {height:32px;width:42%}
+.news-loading {flex:1;min-height:180px}
+.cos-grid .skeleton {height:176px}
+.cosmetics .cos-gen,.cosmetics .cos-actions button:first-child {background:#2866cc;color:white}
+.cosmetics .cos-gen:hover:not(:disabled),.cosmetics .cos-actions button:first-child:hover:not(:disabled) {background:#3276e9}
+.cosmetics .history-wrap input {background:var(--card);border:1px solid var(--line);border-radius:8px}
+.cosmetics .history-wrap input:focus {border-color:var(--accent)}
+.cosmetics .cos-search>button,.cosmetics .cos-menu {border-radius:8px}
+.cosmetics .cos-menu,.cosmetics .cos-actions button:not(:first-child) {background:var(--line)}
+.cosmetics .cos-body {gap:0}
+.cosmetics .cos-detail {width:min(var(--preview),48%);background:var(--card);padding:12px}
+.cosmetics .splitter,.cosmetics .splitter:hover:not(:disabled) {width:12px;cursor:col-resize;padding:0;background:none;touch-action:none}
+.splitter::before {content:"";display:block;width:3px;height:34px;border-radius:2px;background:var(--line);margin:auto}
+.splitter:is(:hover,:focus-visible)::before {background:var(--accent)}
+.cosmetics .variants {grid-template-columns:repeat(auto-fill, minmax(42px,1fr))}
+.cosmetics .variants :is(button,img) {width:100%;height:auto;aspect-ratio:1}
+.cosmetics .cos-grid {grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:10px}
+.tile {position:relative}
+.tile .cos-item {width:100%;height:auto;background:var(--bg);border-radius:8px;padding-bottom:8px}
+.tile .cos-item img {width:100%;height:auto;aspect-ratio:1;background:var(--line)}
+.tile .cos-item :is(b,small) {max-width:calc(100% - 16px)}
+.tile .cos-item:hover {outline:1px solid var(--dim)}
+.tile .cos-item[aria-pressed=true] {outline:2px solid var(--accent)}
+.tier-dot {display:inline-block;width:6px;height:6px;margin-right:5px;border-radius:50%;vertical-align:1px}
+.metrics article:active {cursor:grabbing}
+.quick,.flags {position:absolute;display:flex;gap:4px;right:5px}
+.quick {top:5px}
+.flags {bottom:58px;pointer-events:none}
+.flags svg,.tile .quick button {background:#090c14d9;color:white;padding:4px;border-radius:6px;width:24px;height:24px}
+.flags svg {width:19px;height:19px;padding:3px}
+.tile .quick button[aria-pressed=true] {color:#ffdc62;background:#090c14e6}
+.tile:not(:hover,:focus-within) .quick button:not([aria-pressed=true]) {opacity:0;pointer-events:none}
+.cos-slot:not([hidden]) {overflow:auto}
+[data-density=Compact] .cos-grid {grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:7px}
+[data-density=Compact] .cos-types>div button {height:64px}
+[data-density=Compact] .cos-types img {width:22px;height:22px}
+[data-density=Compact] .content,[data-density=Compact] .cosmetics {padding:10px 16px;gap:6px}
+[data-density=Compact] nav button {height:27px}
+@container (max-width:690px){
+  .cosmetics .cos-search>button {padding-inline:7px;min-width:0}
+  .cosmetics .cos-actions button {padding:2px;font-size:11px}
+}
+@keyframes enter {from{opacity:0;transform:translateY(5px)}}
+@keyframes breathe {to{opacity:.5}}
+@keyframes slide {from{transform:scaleY(.25)}}
+@media (prefers-reduced-motion:no-preference){
+  .shell {transition:grid-template-columns .2s ease}
+  button,.tile,.metrics article,.cos-item img {transition:background-color .14s,color .14s,transform .16s,opacity .14s}
+  .tile:hover,.metrics article:hover {transform:translateY(-2px)}
+  nav .active::before {animation:slide .18s ease-out}
+  dialog[open],.feedback div,.context,.cos-menu,.content,.cosmetics,.cos-detail,.cos-item i svg {animation:enter .16s ease-out}
+  .skeleton {animation:breathe .85s infinite alternate}
+}
+[data-motion=Reduced] * {animation:none!important;transition:none!important}
+[data-motion=Reduced] nav .active::before {animation:none}

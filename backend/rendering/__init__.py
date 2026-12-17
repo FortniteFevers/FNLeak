@@ -1,0 +1,1 @@
+"""Image composition and merging."""

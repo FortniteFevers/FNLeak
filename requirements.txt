@@ -1,0 +1,4 @@
+requests>=2.32,<3
+pywebview>=5,<7
+Pillow>=11,<13
+tweepy>=4.14,<5

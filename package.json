@@ -1,0 +1,7 @@
+{
+  "name": "fnleak-v2",
+  "private": true,
+  "scripts": { "build": "tsc --noEmit && vite build" },
+  "dependencies": { "react": "^19.1.0", "react-dom": "^19.1.0", "lucide-react": "^0.511.0" },
+  "devDependencies": { "vite": "^6.4.0", "typescript": "^5.8.0", "@types/react": "^19.1.0", "@types/react-dom": "^19.1.0" }
+}

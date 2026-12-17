@@ -1,0 +1,99 @@
+.weapons-page {height:100%;min-height:0;overflow:hidden}
+.weapons-page.loot-page {height:auto;min-height:100%;overflow:visible}
+.weapons-page>header,.weapons-page>.work-tools {flex:none}
+.weapon-head h1 {font-size:25px;margin-bottom:4px}
+.weapon-toolbar {gap:7px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.weapon-toolbar select,.weapon-filter-menu summary {min-height:34px;border:1px solid var(--line);border-radius:7px;padding:4px 9px;background:var(--card)}
+.weapon-search {position:relative;flex:1 1 135px;min-width:110px}
+.weapon-search svg {position:absolute;left:9px;color:var(--dim);pointer-events:none}
+.work-tools .weapon-search input[type=search] {width:100%;height:34px;padding-left:30px}
+.weapon-filter-menu {position:relative}
+.weapon-filter-menu summary {display:flex;align-items:center;gap:6px;list-style:none;cursor:pointer}
+.weapon-filter-menu summary::-webkit-details-marker {display:none}
+.weapon-filter-menu summary span {width:6px;height:6px;border-radius:50%;background:#82baff}
+.weapon-filter-menu>div {position:absolute;z-index:5;top:100%;right:0;margin-top:5px;width:212px;padding:9px;display:grid;gap:8px;
+  background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 20px #0007}
+.weapon-filter-menu label {justify-content:space-between}
+.weapon-view-switch button {min-width:30px;padding:3px 6px}
+.weapon-work {flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) clamp(230px,31%,345px);gap:16px}
+.weapon-scroll,.weapon-inspector {overflow:auto;min-height:0;scrollbar-width:thin}
+.weapon-scroll {padding:1px 4px 3px 1px}
+.weapon-section+.weapon-section {margin-top:20px}
+.weapon-section>h2 {display:flex;align-items:center;gap:8px;font:18px MapLabels,system-ui,sans-serif;text-transform:uppercase;margin-bottom:9px}
+.weapon-section>h2::after {content:"";height:1px;background:var(--line);flex:1}
+.weapon-section>h2 small {font:600 11px system-ui;background:var(--card);border-radius:5px;padding:2px 5px}
+.weapon-tiles {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,155px),1fr));gap:10px}
+.weapon-tile {position:relative;display:grid;grid-template-rows:auto 1fr;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.weapon-tile.selected {border-color:#75aaf0}
+.weapon-tile:has(.weapon-card-hit:hover) {background:var(--hover)}
+.weapon-tile .weapon-card-hit {position:absolute;z-index:1;inset:0;padding:0;border-radius:inherit;background:none}
+.weapon-tile .weapon-card-hit:hover,.weapon-tile .weapon-card-hit[aria-pressed=true] {background:none}
+.weapon-tile-content {display:grid;align-content:start;gap:7px;padding:9px;overflow-wrap:anywhere}
+.weapon-tile-content h3 {min-height:2.2em;font-size:14px;line-height:1.1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.weapon-tile-content p {font-size:11px;color:var(--dim);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.weapon-art {height:108px;overflow:hidden;border-radius:6px;display:grid;place-items:center;border-bottom:1px solid var(--line);
+  background-color:color-mix(in srgb,var(--card) 55%,var(--bg));
+  background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);
+  background-size:18px 18px;background-position:center}
+.weapon-tile .weapon-art {height:auto;aspect-ratio:1.65;border-radius:0}
+.weapon-art img {width:100%;height:100%;min-height:0;padding:7px;object-fit:contain;display:block;filter:drop-shadow(0 3px 5px #0007)}
+.weapon-art .weapon-art-fallback {width:36px;height:36px;color:var(--dim)}
+.weapon-rarity,.weapon-swatches {display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.weapon-rarity span {font-size:11px;font-weight:700}
+.weapon-swatches {gap:2px}
+.weapon-swatches button {position:relative;z-index:2;width:16px;height:18px;padding:0;display:grid;place-items:center;border-radius:4px;background:transparent}
+.weapon-swatches button::after {content:"";width:7px;height:7px;border-radius:50%;background:var(--swatch);opacity:.62}
+.work-page .weapon-swatches button[aria-pressed=true] {background:var(--line)}
+.weapon-swatches button[aria-pressed=true]::after {opacity:1}
+.weapon-at-glance,.weapon-sources,.weapon-metrics,.weapon-detail-values,.weapon-ranks dl {margin:0;font-variant-numeric:tabular-nums}
+.weapon-at-glance {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+.weapon-at-glance>div,.weapon-metrics>div {display:flex;flex-direction:column-reverse;gap:3px}
+.weapon-at-glance dt {color:var(--dim);font-size:8px;font-weight:650}
+.weapon-at-glance dd,.weapon-sources dd,.weapon-metrics dd,.weapon-detail-values dd,.weapon-ranks dd {margin:0;font-weight:700}
+.weapon-at-glance dd {font-size:11px;white-space:nowrap}
+.weapon-sources {display:grid;gap:4px;border-top:1px solid var(--line);padding-top:6px}
+.weapon-sources>div,.weapon-detail-values>div,.weapon-ranks dl>div {display:flex;gap:6px;justify-content:space-between;align-items:baseline}
+.weapon-tile .weapon-sources {font-size:10px}
+.weapon-sources dt,.weapon-detail-values dt,.weapon-ranks dt {color:var(--dim)}
+.weapon-inspector {display:grid;gap:9px;align-content:start;background:var(--card);padding:12px;border-radius:8px;overflow-wrap:anywhere}
+.weapon-inspector .weapon-art {height:136px}
+.weapon-inspector h2 {font-size:21px;line-height:1.12}
+.weapon-inspector p {font-size:12px;color:var(--dim);line-height:1.4}
+.weapon-inspector .weapon-swatches button {width:19px;height:19px}
+.weapon-detail-stats {display:grid;gap:10px}
+.weapon-metrics {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.weapon-metrics>div {display:grid;align-content:start;padding:7px 8px;border:1px solid var(--line);border-radius:6px}
+.weapon-metrics dt {color:var(--dim);font-size:10px;font-weight:700;text-transform:uppercase}
+.weapon-metrics dd {font-size:22px;line-height:1}
+.weapon-metrics small {font-size:10px}
+.weapon-detail-values,.weapon-ranks dl {display:grid;gap:5px;font-size:12px}
+.weapon-ranks,.weapon-detail-sources {border-top:1px solid var(--line);padding-top:8px}
+.weapon-ranks h3,.weapon-detail-sources h3 {font-size:13px}
+.weapon-ranks dl,.weapon-detail-sources dl {margin-top:6px}
+.weapon-ranks dd small {display:inline-block;margin-left:3px;font-weight:400;white-space:nowrap}
+.weapon-detail-sources dl {padding:0;border:0;font-size:12px}
+.weapon-table-scroll {overflow:auto}
+.weapon-table {width:100%;border-collapse:collapse;font-size:12px;text-align:left;white-space:nowrap}
+.weapon-table th,.weapon-table td {border-bottom:1px solid var(--line);padding:5px 7px}
+.weapon-table td:first-child {white-space:normal}
+.weapon-table tr.selected {background:var(--card)}
+.weapon-table button,.work-page .weapon-table button[aria-pressed=true] {text-align:left;padding:3px 0;background:transparent;color:inherit}
+.weapon-table tr.selected button {color:#82baff}
+.weapon-more {margin-block:12px}
+.weapon-inspector details button {width:100%;margin-top:4px;font-size:11px;overflow-wrap:anywhere}
+.weapon-weight-grid,.weapon-rolls {display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:7px}
+.weapon-weights {display:grid;gap:8px;padding:10px 0;border-block:1px solid var(--line)}
+.weapon-weight-grid label,.weapon-rolls article {display:grid;gap:6px;padding:8px;background:var(--card);border-radius:8px;overflow-wrap:anywhere}
+.weapon-weight-grid input {width:100%}
+.weapon-empty-slot {min-height:90px;display:grid;place-items:center}
+.weapon-share {width:min(760px,94%)}
+.weapon-share-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,1fr);gap:10px}
+.weapon-share-grid>img {width:100%;max-height:58vh;object-fit:contain}
+.weapon-share textarea {margin-top:8px}
+@container (max-width:720px) {
+  .weapon-work {grid-template-columns:minmax(0,1fr) minmax(174px,39%);gap:10px}
+  .weapon-tiles {grid-template-columns:repeat(auto-fill,minmax(min(100%,135px),1fr))}
+  .weapon-inspector {padding:9px}
+  .weapon-inspector .weapon-art {height:108px}
+  .weapon-at-glance {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
